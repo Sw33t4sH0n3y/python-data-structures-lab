@@ -80,3 +80,42 @@ def hometown_info():
 
 # Call the function and print the result
 print('Exercise 4:', hometown_info())
+
+# Exercise 5: Iterating Over Dictionary Items
+#
+# Define an empty list named home_town_items.
+# Use a for loop to iterate over the key: value pairs in the home_town dictionary and append a string with the following format to home_town_items: "<key> = <value>"
+
+def list_home_town_items():
+    # your code here
+    home_town = {
+        'city': 'Washington',
+        'state': "DC",
+        'population': '702250'
+    }
+
+    home_town_items = []
+
+    for key, value in home_town.items():
+        home_town_items.append(f"{key} = {value}")
+
+    return home_town_items
+
+# Call the function and print the result
+print('Exercise 5:', list_home_town_items())
+
+# Exercise 6: Celebrate Students
+#
+# Using the list of students and a list comprehension, assign to a variable named awesome_students a new list containing strings.
+# For example: ["Tina is awesome!", "Fred is awesome!", "Wilma is awesome!"]
+
+def create_awesome_students():
+    # your code here
+    students = [ 'Booby', 'Jessica', 'Bianca']
+
+    awesome_students = [f"{student} is awesome!" for student in students]
+
+    return awesome_students
+
+# Call the function and print the result
+print('Exercise 6:', create_awesome_students())
